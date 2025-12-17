@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Casino Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* FONDO RULETA */
+.ruleta {
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: conic-gradient(
+    red 0deg 30deg,
+    black 30deg 60deg,
+    red 60deg 90deg,
+    black 90deg 120deg,
+    red 120deg 150deg,
+    black 150deg 180deg,
+    red 180deg 210deg,
+    black 210deg 240deg,
+    red 240deg 270deg,
+    black 270deg 300deg,
+    red 300deg 330deg,
+    black 330deg 360deg
+  );
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: girar 6s linear infinite;
+  opacity: 0.15;
+  z-index: -1;
+}
+
+@keyframes girar {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px 40px;
+}
+
+.bonus {
+  color: red;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  background: #25D366;
+  color: black;
+  padding: 18px 30px;
+  font-size: 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.btn-whatsapp:hover {
+  background: #1ebe5b;
+}
+
+section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.features {
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+.verificada {
+  margin-top: 15px;
+  color: #00ff99;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="ruleta"></div>
+
+<header>
+  <h1>🎰 CASINO ONLINE</h1>
+
+  <div class="bonus">
+    TE RECIBIMOS CON UN 30% EXTRA
+  </div>
+
+  <!-- BOTÓN WHATSAPP -->
+  <a class="btn-whatsapp"
+     href="https://wa.me/5491112345678?text=Hola,%20pedime%20mi%20usuario"
+     target="_blank">
+     📲 Pedime tu usuario 🎁
+  </a>
+</header>
+
+<section>
+  <div class="features">
+    ✔ Simple · ✔ Directo · ✔ Seguro
+  </div>
+
+  <div class="verificada">
+    🔒 Plataforma verificada
+  </div>
+</section>
+
+<footer>
+  © 2025 Casino Online
+</footer>
+
+</body>
+</htm
+subiendo mi sitio web
